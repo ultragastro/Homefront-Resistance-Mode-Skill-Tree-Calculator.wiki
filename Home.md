@@ -6,7 +6,7 @@ Thanks for checking out, hope you enjoy your day and stay!
 
 ## Version 1.01
 
-Replacing version 1.0 and acting as the first version of Skill Calculator in this location, this version saw general quality of life improvements, with little niggles being ironed out.
+Replacing version 1.0 and acting as the first version of the Skill Calculator in this location, this version saw general quality of life improvements, with little niggles being ironed out.
 
 * Changed height for background list to 439px, the exact height of the Skills Tree, ensures previews have the correct hold.
 * Removed hover event for selected Skill Tree TabLinks
