@@ -1,6 +1,6 @@
-Welcome to the Wiki page for Homefront The Revolution: Resistance Mode Skill Tree Calculator.
+Welcome to the Wiki page for my Homefront The Revolution: Resistance Mode Skill Tree Calculator.
 
-Thanks for checking out, hope you enjoy your day and stay!
+Thanks for checking it out, hope you enjoy your day and stay!
 
 # Change Log:
 
